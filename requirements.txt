@@ -1,0 +1,19 @@
+# Core browser automation (Stagehand v4 in-process SDK + Browserbase cloud)
+stagehand>=4.3.0,<5.0.0
+browserbase>=1.15.0,<2.0.0
+
+# Settings, schemas, and HTTP/LLM clients
+pydantic>=2.12.0,<3.0.0
+pydantic-settings>=2.6.0,<3.0.0
+httpx>=0.23.0,<1.0.0
+openai>=1.60.0,<3.0.0
+tenacity>=9.0.0,<10.0.0
+python-dotenv>=1.0.0,<2.0.0
+
+# Static-first HTML sanitisation and Markdown conversion
+beautifulsoup4>=4.12.0,<5.0.0
+markdownify>=0.13.0,<2.0.0
+
+# Mission Control REST + SSE bridge (server.py)
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
