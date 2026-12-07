@@ -1701,6 +1701,12 @@ async def control_run(run_id: str, payload: ControlRequest) -> dict[str, Any]:
         ctx.task.cancel()
     return {"ok": True, "status": "aborted"}
 
+from fastapi.staticfiles import StaticFiles
+
+FRONTEND_DIST = ROOT / "frontend" / "dist"
+if FRONTEND_DIST.is_dir():
+    app.mount("/", StaticFiles(directory=str(FRONTEND_DIST), html=True), name="frontend")
+
 
 if __name__ == "__main__":
     import uvicorn

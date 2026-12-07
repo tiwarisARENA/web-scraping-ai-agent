@@ -1,0 +1,13 @@
+services:
+  mission-control:
+    build: .
+    image: nemotron-scraping-agent:latest
+    container_name: nemotron-mission-control
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./output:/app/output
+      - ./.cache:/app/.cache
+    restart: unless-stopped
